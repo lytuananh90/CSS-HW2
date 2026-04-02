@@ -12,12 +12,24 @@ header {
 nav {
   background-color: #cfe0c3;
   padding: 10px;
+  display: inline-block;
+  width: 80%;
 }
 
 nav ul {
   margin: 0;
   padding: 0;
 }
+
+nav img {
+  width: 10%;
+}
+
+/* li {
+  display: inline-block;
+  width: 150px;
+  list-style-type: none;
+} */
 
 main {
   background-color: #ffffff;
@@ -31,12 +43,6 @@ footer {
   text-align: center;
 }
 
-li {
-  display: inline-block;
-  width: 150px;
-  list-style-type: none;
-}
-
 h1 {
   text-align: center;
   font-family: Georgia, "Times New Roman", serif;
@@ -45,4 +51,22 @@ h1 {
 
 p {
   line-height: 1.6;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 40% 40%;
+  justify-content: space-evenly;
+  align-items: start;
+  row-gap: 20px;
+}
+
+.grid img {
+  width: 100%;
+}
+
+.flex {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
 }
